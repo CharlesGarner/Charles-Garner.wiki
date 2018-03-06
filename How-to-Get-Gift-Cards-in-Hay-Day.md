@@ -4,6 +4,7 @@
 ****
 Once the crops grow, it can be sold and points will be earned. As one unlocks different stages of the game, he or she gets introduced to new crops and other activities like fishing etc. players often want to know how they can get gift cards in hay day. Now, acquiring gift cards is quite easy in hay day. Here are a few ways of getting gift cards in hay day. 
 
+
 # Method 1: Reviving Neighbor’s Plant
 
 You get the option of getting a chance to revive your neighbor’s plants or crops which allows you to get a gift card. This is very simple. You need to go your neighbor’s garden. Here you will see there are crops which appear with an exclamation mark. This means that these plants need to be revived.  
@@ -13,6 +14,7 @@ You get the option of getting a chance to revive your neighbor’s plants or cro
 Once you do that, the color of the plant changes into a green plant which says that the plant has been revived. Now, the place where the exclamation mark appeared shows your picture. When your neighbor sees this and taps on it, you automatically gain a gift card.  
 
 Thus, we see that this is a rather easy way of earning gift cards in hay day. You can speed up this process of getting gift cards by using some Hay day cheats here. Check these quick hacks: [https://www.republiclab.com/hay-day-hack/](https://www.republiclab.com/hay-day-hack/) 
+
 
 # Method 2: Helping to Complete Boat Orders 
 
